@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developer Pinto | ICT Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top">DP</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hello">Hi, I'm</p>
+      <h1 id="heroName" aria-label="Developer Pinto">Developer Pinto</h1>
+      <p class="tagline">ICT student at Embu College. I build programs in C, create web pages and set up networks.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-pink" href="#projects">See my projects</a>
+        <a class="btn btn-white" href="#contact">Say hello</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <img class="photo-box" src="me.jpg" alt="Photo of Developer Pinto wearing a black cap and a white football jersey">
+        <div class="about-text">
+          <p>I'm <strong>Developer Pinto</strong>, a student at <strong>Embu College</strong> doing a <strong>Diploma in Information Communication Technology</strong>.</p>
+          <p>I build programs in C, create and style web pages, and I hold <strong>two Cisco certificates in networking</strong>. I'm looking for chances to learn, collaborate and build real systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <p class="section-note">Tap a skill to learn more.</p>
+      <div class="skills" id="skills-list">
+        <button class="skill c-yellow" data-level="I build the structure of web pages with HTML.">HTML</button>
+        <button class="skill c-pink" data-level="I style web pages with CSS to make them look good.">CSS</button>
+        <button class="skill c-blue" data-level="I build programs and management systems in C.">C Programming</button>
+        <button class="skill c-mint" data-level="I have been awarded two Cisco certificates in networking.">Networking</button>
+      </div>
+      <p class="skill-output" id="skillOutput" aria-live="polite">Pick a skill above.</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card c-yellow">
+          <h3>Library Management System</h3>
+          <p>A system for managing a library's books and the people who borrow them.</p>
+          <p class="tags">Built in C</p>
+        </article>
+        <article class="card c-blue">
+          <h3>Hospital Management System</h3>
+          <p>A system for managing hospital records and day-to-day operations.</p>
+          <p class="tags">Built in C</p>
+        </article>
+        <article class="card c-mint">
+          <h3>POS &amp; Inventory System</h3>
+          <p>A point-of-sale system that records sales and keeps track of stock.</p>
+          <p class="tags">Built in C</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="section">
+      <h2>Resume</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Diploma in Information Communication Technology</h3>
+          <p class="when">Embu College</p>
+          <p>Studying programming, web development and networking.</p>
+        </li>
+        <li>
+          <h3>Two Cisco Networking Certificates</h3>
+          <p class="when">Cisco</p>
+          <p>Awarded for networking skills.</p>
+        </li>
+        <li>
+          <h3>Software and Web Projects</h3>
+          <p class="when">Hands-on practice</p>
+          <p>Library, Hospital and POS &amp; Inventory management systems, plus web pages built and styled from scratch.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p class="section-note">Have a question or an opportunity? Reach me on any of these, or send a message below.</p>
+
+      <ul class="contact-links">
+        <li><a class="btn btn-yellow" href="mailto:erick948muriuki@gmail.com">Email</a></li>
+        <li><a class="btn btn-mint" href="https://wa.me/254727783833" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a class="btn btn-blue" href="https://www.instagram.com/pinto254mugendi" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a class="btn btn-pink" href="https://www.tiktok.com/@erick254mugendi" target="_blank" rel="noopener">TikTok</a></li>
+      </ul>
+      <p class="contact-details">erick948muriuki@gmail.com &nbsp;|&nbsp; 0727 783 833</p>
+
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name">
+
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <button type="submit" class="btn btn-pink">Send message</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Developer Pinto. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
